@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">H&amp;L</div>
+      <div class="brand-text">
+        <div class="brand-name">Hearth &amp; Ledger</div>
+        <div class="brand-sub">The Alvarez household</div>
+      </div>
+    </div>
+    <label class="month-label" for="monthPicker">Budget month</label>
+    <select id="monthPicker" class="month-picker"></select>
+    <nav class="side-nav" id="sideNav">
+      <a href="#/" data-route="dashboard"><span class="nav-ico">🏠</span>Dashboard</a>
+      <a href="#/transactions" data-route="transactions"><span class="nav-ico">⇄</span>Transactions</a>
+      <a href="#/budgets" data-route="budgets"><span class="nav-ico">◔</span>Budgets</a>
+      <a href="#/bills" data-route="bills"><span class="nav-ico">🧾</span>Bills</a>
+      <a href="#/goals" data-route="goals"><span class="nav-ico">🎯</span>Goals</a>
+      <a href="#/accounts" data-route="accounts"><span class="nav-ico">🏦</span>Accounts</a>
+      <a href="#/reports" data-route="reports"><span class="nav-ico">📊</span>Reports</a>
+      <a href="#/calculators" data-route="calculators"><span class="nav-ico">🧮</span>Calculators</a>
+    </nav>
+    <div class="side-foot">
+      <div class="side-foot-label">Net worth</div>
+      <div class="side-foot-value" id="sideNetWorth">—</div>
+      <div class="side-foot-note">All accounts, updated Nov 28, 2026</div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="topbar">
+      <div class="brand-text">
+        <div class="brand-name">Hearth &amp; Ledger</div>
+        <div class="brand-sub">The Alvarez household</div>
+      </div>
+      <select id="monthPickerMobile" class="month-picker month-picker-mobile" aria-label="Budget month"></select>
+    </header>
+    <main id="view" class="view"></main>
+    <footer class="page-foot">Hearth &amp; Ledger · A working household budget, kept by hand and checked every Sunday.</footer>
+  </div>
+</div>
+
+<nav class="bottom-nav" id="bottomNav">
+  <a href="#/" data-route="dashboard"><span class="nav-ico">🏠</span>Home</a>
+  <a href="#/transactions" data-route="transactions"><span class="nav-ico">⇄</span>Activity</a>
+  <a href="#/budgets" data-route="budgets"><span class="nav-ico">◔</span>Budgets</a>
+  <a href="#/bills" data-route="bills"><span class="nav-ico">🧾</span>Bills</a>
+  <a href="#/goals" data-route="goals"><span class="nav-ico">🎯</span>Goals</a>
+  <a href="#/accounts" data-route="accounts"><span class="nav-ico">🏦</span>Accounts</a>
+  <a href="#/reports" data-route="reports"><span class="nav-ico">📊</span>Reports</a>
+  <a href="#/calculators" data-route="calculators"><span class="nav-ico">🧮</span>Calc</a>
+</nav>
+
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
